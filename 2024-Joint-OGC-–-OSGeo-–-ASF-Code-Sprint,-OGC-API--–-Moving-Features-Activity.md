@@ -61,7 +61,7 @@ If you have any questions during the code sprint, feel free to ask us!
 * Taehoon Kim (Co-editor of OGC API - Moving Features), [✉️](mailto:kim.taehoon@aist.go.jp), discord: @taehoonkim5747
 * Wijae Cho (Developer), [✉️](mailto:cho-wijae@aist.go.jp), discord: @WijaeCho#3486
 
-### [Note] Previous workshop material
+### [Note] Previous workshop materials
 If you're new to OGC API - Moving Features, we recommend reading the [materials from the previous workshop](https://github.com/opengeospatial/mf-swg/tree/main/workshop/FOSS4G_Asia_2023). 
 
 We've also included tutorials using [MF-API Server](https://github.com/aistairc/mf-api) and [STINUUM](https://github.com/aistairc/mf-cesium/tree/mf-cesium_api), so you can easily get started with OGC API - Moving Features!
