@@ -1,5 +1,5 @@
 ## Overview
-The OGC Moving Fetature SWG is participating in the [2024 Joint OGC – OSGeo – ASF Code Sprint](https://opengeospatial.github.io/dev-ogc-sprint-landing-23/).
+The OGC Moving Features SWG is participating in the [2024 Joint OGC – OSGeo – ASF Code Sprint](https://opengeospatial.github.io/dev-ogc-sprint-landing-23/).
 
 If you want to get more information about this code sprint, please refer to the [event wiki page](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint). 
 
