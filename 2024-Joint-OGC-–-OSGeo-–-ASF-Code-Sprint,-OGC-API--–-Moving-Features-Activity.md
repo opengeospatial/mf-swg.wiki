@@ -16,7 +16,7 @@ Documentation
 
 Development
 - [ ] Further development of APIs not supported by [MF-API Server](https://github.com/aistairc/mf-api) (queryable API part)
-- [ ] Fixes and refactorings to bring MF-API Server in line with the latest pygeoapi.
+- [ ] Fixes and refactorings to bring MF-API Server in line with the latest [pygeoapi](https://github.com/geopython/pygeoapi).
 - [ ] Add OGC API - Moving Features as one of [pygeoapi's providers](https://docs.pygeoapi.io/en/stable/data-publishing/index.html#providers-overview)
 
 and AOB!
