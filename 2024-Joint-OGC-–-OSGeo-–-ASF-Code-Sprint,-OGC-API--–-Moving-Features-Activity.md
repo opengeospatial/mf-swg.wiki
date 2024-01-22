@@ -23,7 +23,10 @@ and AOB!
 
 ## Schedule
 
-The code sprint will be held on Western European Time (WET/UTC/GMT). You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=26&month=2&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
+The code sprint will be held on Western European Time (WET/UTC/GMT). 
+
+You can check [here](https://www.timeanddate.com/worldclock/meetingtime.html?day=26&month=2&year=2024&p1=224&p2=179&p3=16&p4=44&p5=240&p6=136&iv=0) the time in other locations.  
+
 This is the schedule for the main track.
 
 Date |Time | Day/ Activity | Discord channel
