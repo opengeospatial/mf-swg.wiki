@@ -1,5 +1,7 @@
 ## Overview
-The OGC Moving Fetature SWG is participating in the [2024 Joint OGC – OSGeo – ASF Code Sprint](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint). 
+The OGC Moving Fetature SWG is participating in the [2024 Joint OGC – OSGeo – ASF Code Sprint](https://opengeospatial.github.io/dev-ogc-sprint-landing-23/).
+
+If you want to get more information about this code sprint, please refer to the [event wiki page](https://github.com/opengeospatial/developer-events/wiki/2024-Joint-OGC-%E2%80%93-OSGeo-%E2%80%93-ASF-Code-Sprint). 
 
 We will be working primarily on the [OGC API - Moving Feature](https://ogcapi.ogc.org/movingfeatures/), but if it's a related topic, we'd love to hear from you.
 
@@ -16,10 +18,10 @@ Documentation
 
 Development
 - [ ] Further development of APIs not supported by [MF-API Server](https://github.com/aistairc/mf-api) (queryable API part)
-- [ ] Fixes and refactorings to bring MF-API Server in line with the latest [pygeoapi](https://github.com/geopython/pygeoapi).
+- [ ] Fixes and refactorings to bring the MF-API Server in line with the latest [pygeoapi](https://github.com/geopython/pygeoapi).
 - [ ] Add OGC API - Moving Features as one of [pygeoapi's providers](https://docs.pygeoapi.io/en/stable/data-publishing/index.html#providers-overview)
 
-and AOB!
+And AOB!
 
 ## Schedule
 
@@ -71,4 +73,4 @@ We've also included tutorials using [MF-API Server](https://github.com/aistairc/
 
 ## Summary
 
-Daily activity reports will be added here
+Daily activity reports will be added here.
